@@ -169,6 +169,7 @@ Most notably this excludes any (cloud) services offered by companies based in th
 - [Koyeb](https://www.koyeb.com/)
 - [Upsun](https://upsun.com/)
 - [Sliplane](https://sliplane.io/)
+- [Alplink](https://alplink.eu/) - Managed hosting for Odoo Community, Matomo and WordPress, each on a virtual machine of its own in Germany or Finland.
 
 ## Password managers
 
